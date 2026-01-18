@@ -11,7 +11,7 @@ class BuyViewController: UIViewController {
 
     // MARK: - Properties
 
-    var coordinator: MainCoordinator?
+    var coordinator: BuyCoordinator?
 
     // MARK: - View Lifecycle
 
@@ -21,6 +21,12 @@ class BuyViewController: UIViewController {
         view.backgroundColor = .systemBackground
 
         title = "Buy"
+    }
+
+    override func viewDidDisappear(_ animated: Bool) {
+        super.viewDidDisappear(animated)
+
+        coordinator?.didFinishBuying()
     }
 
 }
