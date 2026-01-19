@@ -23,10 +23,4 @@ class BuyViewController: UIViewController {
         title = "Buy"
     }
 
-    override func viewDidDisappear(_ animated: Bool) {
-        super.viewDidDisappear(animated)
-
-        coordinator?.didFinishBuying()
-    }
-
 }
